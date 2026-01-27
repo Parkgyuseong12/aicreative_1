@@ -1,0 +1,148 @@
+{
+  "_description": "API 응답 예시 모음",
+
+  "GET /api/stores/nearby": {
+    "_description": "주변 매장 목록 (사용자 위치 기준)",
+    "_request": "GET /api/stores/nearby?lat=37.5000&lng=127.0300&radius=5",
+    "response": {
+      "stores": [
+        {
+          "id": 1,
+          "name": "두쫀쿠 강남역점",
+          "address": "서울특별시 강남구 강남대로 396",
+          "coordinates": { "lat": 37.4979, "lng": 127.0276 },
+          "phone": "02-1234-5678",
+          "distance": 0.3,
+          "isOpen": true,
+          "availableCount": 5,
+          "totalCount": 9,
+          "operatingHours": {
+            "today": { "open": "10:00", "close": "22:00", "isClosed": false }
+          }
+        },
+        {
+          "id": 3,
+          "name": "두쫀쿠 판교테크노점",
+          "address": "경기도 성남시 분당구 판교역로 235",
+          "coordinates": { "lat": 37.3947, "lng": 127.1112 },
+          "phone": "031-345-6789",
+          "distance": 4.2,
+          "isOpen": true,
+          "availableCount": 4,
+          "totalCount": 9,
+          "operatingHours": {
+            "today": { "open": "08:00", "close": "21:00", "isClosed": false }
+          }
+        }
+      ],
+      "userLocation": { "lat": 37.5000, "lng": 127.0300 },
+      "radiusKm": 5,
+      "totalResults": 2
+    }
+  },
+
+  "GET /api/stores/:id": {
+    "_description": "매장 상세 정보 + 실시간 재고",
+    "_request": "GET /api/stores/1",
+    "response": {
+      "store": {
+        "id": 1,
+        "name": "두쫀쿠 강남역점",
+        "address": "서울특별시 강남구 강남대로 396",
+        "addressDetail": "강남역 11번 출구 앞",
+        "coordinates": { "lat": 37.4979, "lng": 127.0276 },
+        "phone": "02-1234-5678",
+        "isOpen": true,
+        "operatingHours": {
+          "mon": { "open": "10:00", "close": "22:00", "isClosed": false },
+          "tue": { "open": "10:00", "close": "22:00", "isClosed": false },
+          "wed": { "open": "10:00", "close": "22:00", "isClosed": false },
+          "thu": { "open": "10:00", "close": "22:00", "isClosed": false },
+          "fri": { "open": "10:00", "close": "23:00", "isClosed": false },
+          "sat": { "open": "11:00", "close": "23:00", "isClosed": false },
+          "sun": { "open": "11:00", "close": "21:00", "isClosed": false }
+        },
+        "cookies": [
+          {
+            "id": 1,
+            "name": "오리지널 쫀득쿠키",
+            "category": "classic",
+            "description": "두쫀쿠의 시그니처! 겉바속쫀의 정석",
+            "price": 3500,
+            "imageUrl": "/images/cookies/original.jpg",
+            "inventory": {
+              "quantity": 15,
+              "status": "available",
+              "statusLabel": "여유",
+              "lastUpdatedAt": "2024-06-15T14:30:00Z"
+            }
+          },
+          {
+            "id": 2,
+            "name": "더블 초코칩",
+            "category": "classic",
+            "description": "진한 코코아 반죽에 벨기에 초콜릿 칩이 듬뿍",
+            "price": 3800,
+            "imageUrl": "/images/cookies/double-choco.jpg",
+            "inventory": {
+              "quantity": 3,
+              "status": "low",
+              "statusLabel": "임박",
+              "lastUpdatedAt": "2024-06-15T14:25:00Z"
+            }
+          },
+          {
+            "id": 3,
+            "name": "말차 화이트초코",
+            "category": "classic",
+            "description": "제주 말차와 화이트초콜릿의 달콤 쌉싸름 조화",
+            "price": 4000,
+            "imageUrl": "/images/cookies/matcha.jpg",
+            "inventory": {
+              "quantity": 0,
+              "status": "sold_out",
+              "statusLabel": "품절",
+              "lastUpdatedAt": "2024-06-15T13:45:00Z"
+            }
+          }
+        ],
+        "summary": {
+          "totalItems": 9,
+          "availableItems": 5,
+          "soldOutItems": 2,
+          "lowStockItems": 2
+        }
+      }
+    }
+  },
+
+  "WebSocket inventory_update": {
+    "_description": "실시간 재고 변경 이벤트",
+    "event": "inventory_update",
+    "payload": {
+      "storeId": 1,
+      "cookieId": 2,
+      "cookieName": "더블 초코칩",
+      "previousQuantity": 3,
+      "currentQuantity": 2,
+      "status": "low",
+      "statusLabel": "임박",
+      "changeType": "sale",
+      "updatedAt": "2024-06-15T14:35:00Z"
+    }
+  },
+
+  "WebSocket stock_alert": {
+    "_description": "재고 알림 이벤트 (품절 임박 시)",
+    "event": "stock_alert",
+    "payload": {
+      "storeId": 1,
+      "cookieId": 2,
+      "cookieName": "더블 초코칩",
+      "alertType": "low_stock",
+      "message": "더블 초코칩이 2개 남았습니다!",
+      "quantity": 2,
+      "timestamp": "2024-06-15T14:35:00Z"
+    }
+  }
+}

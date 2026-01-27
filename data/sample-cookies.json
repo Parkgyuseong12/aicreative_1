@@ -1,0 +1,85 @@
+{
+  "cookies": [
+    {
+      "id": 1,
+      "name": "오리지널 쫀득쿠키",
+      "category": "classic",
+      "description": "두쫀쿠의 시그니처! 겉바속쫀의 정석",
+      "price": 3500,
+      "imageUrl": "/images/cookies/original.jpg",
+      "isActive": true
+    },
+    {
+      "id": 2,
+      "name": "더블 초코칩",
+      "category": "classic",
+      "description": "진한 코코아 반죽에 벨기에 초콜릿 칩이 듬뿍",
+      "price": 3800,
+      "imageUrl": "/images/cookies/double-choco.jpg",
+      "isActive": true
+    },
+    {
+      "id": 3,
+      "name": "말차 화이트초코",
+      "category": "classic",
+      "description": "제주 말차와 화이트초콜릿의 달콤 쌉싸름 조화",
+      "price": 4000,
+      "imageUrl": "/images/cookies/matcha.jpg",
+      "isActive": true
+    },
+    {
+      "id": 4,
+      "name": "솔티드 카라멜",
+      "category": "classic",
+      "description": "프랑스산 게랑드 소금과 수제 카라멜",
+      "price": 4000,
+      "imageUrl": "/images/cookies/salted-caramel.jpg",
+      "isActive": true
+    },
+    {
+      "id": 5,
+      "name": "피넛버터 앤 젤리",
+      "category": "classic",
+      "description": "고소한 피넛버터와 딸기잼의 클래식 조합",
+      "price": 3800,
+      "imageUrl": "/images/cookies/pbj.jpg",
+      "isActive": true
+    },
+    {
+      "id": 6,
+      "name": "딸기 치즈케이크",
+      "category": "seasonal",
+      "description": "🍓 봄 한정! 생딸기와 크림치즈의 만남",
+      "price": 4500,
+      "imageUrl": "/images/cookies/strawberry-cheesecake.jpg",
+      "isActive": true
+    },
+    {
+      "id": 7,
+      "name": "흑임자 인절미",
+      "category": "seasonal",
+      "description": "🌾 고소한 흑임자와 쫀득한 인절미 토핑",
+      "price": 4500,
+      "imageUrl": "/images/cookies/black-sesame.jpg",
+      "isActive": true
+    },
+    {
+      "id": 8,
+      "name": "프리미엄 트러플 솔트",
+      "category": "premium",
+      "description": "이탈리안 블랙 트러플과 플뢰르 드 셀",
+      "price": 6000,
+      "imageUrl": "/images/cookies/truffle.jpg",
+      "isActive": true
+    },
+    {
+      "id": 9,
+      "name": "미니 어쏘트 6종",
+      "category": "mini",
+      "description": "인기 메뉴 6종을 미니 사이즈로! 선물용 추천",
+      "price": 12000,
+      "imageUrl": "/images/cookies/mini-assort.jpg",
+      "isActive": true
+    }
+  ]
+}

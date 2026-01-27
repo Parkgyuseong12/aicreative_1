@@ -1,0 +1,197 @@
+{
+  "_comment": "재고 상태 기준: 0개=품절(sold_out), 1~5개=임박(low), 6개 이상=여유(available)",
+
+  "inventory": [
+    {
+      "storeId": 1,
+      "cookieId": 1,
+      "quantity": 15,
+      "status": "available",
+      "lastUpdatedAt": "2024-06-15T14:30:00Z"
+    },
+    {
+      "storeId": 1,
+      "cookieId": 2,
+      "quantity": 3,
+      "status": "low",
+      "lastUpdatedAt": "2024-06-15T14:25:00Z"
+    },
+    {
+      "storeId": 1,
+      "cookieId": 3,
+      "quantity": 0,
+      "status": "sold_out",
+      "lastUpdatedAt": "2024-06-15T13:45:00Z"
+    },
+    {
+      "storeId": 1,
+      "cookieId": 4,
+      "quantity": 8,
+      "status": "available",
+      "lastUpdatedAt": "2024-06-15T14:00:00Z"
+    },
+    {
+      "storeId": 1,
+      "cookieId": 5,
+      "quantity": 12,
+      "status": "available",
+      "lastUpdatedAt": "2024-06-15T14:30:00Z"
+    },
+    {
+      "storeId": 1,
+      "cookieId": 6,
+      "quantity": 2,
+      "status": "low",
+      "lastUpdatedAt": "2024-06-15T14:20:00Z"
+    },
+    {
+      "storeId": 1,
+      "cookieId": 7,
+      "quantity": 5,
+      "status": "low",
+      "lastUpdatedAt": "2024-06-15T14:15:00Z"
+    },
+    {
+      "storeId": 1,
+      "cookieId": 8,
+      "quantity": 0,
+      "status": "sold_out",
+      "lastUpdatedAt": "2024-06-15T12:00:00Z"
+    },
+    {
+      "storeId": 1,
+      "cookieId": 9,
+      "quantity": 6,
+      "status": "available",
+      "lastUpdatedAt": "2024-06-15T14:30:00Z"
+    },
+
+    {
+      "storeId": 2,
+      "cookieId": 1,
+      "quantity": 20,
+      "status": "available",
+      "lastUpdatedAt": "2024-06-15T15:00:00Z"
+    },
+    {
+      "storeId": 2,
+      "cookieId": 2,
+      "quantity": 18,
+      "status": "available",
+      "lastUpdatedAt": "2024-06-15T15:00:00Z"
+    },
+    {
+      "storeId": 2,
+      "cookieId": 3,
+      "quantity": 10,
+      "status": "available",
+      "lastUpdatedAt": "2024-06-15T14:50:00Z"
+    },
+    {
+      "storeId": 2,
+      "cookieId": 4,
+      "quantity": 0,
+      "status": "sold_out",
+      "lastUpdatedAt": "2024-06-15T14:30:00Z"
+    },
+    {
+      "storeId": 2,
+      "cookieId": 5,
+      "quantity": 4,
+      "status": "low",
+      "lastUpdatedAt": "2024-06-15T14:45:00Z"
+    },
+    {
+      "storeId": 2,
+      "cookieId": 6,
+      "quantity": 15,
+      "status": "available",
+      "lastUpdatedAt": "2024-06-15T15:00:00Z"
+    },
+    {
+      "storeId": 2,
+      "cookieId": 7,
+      "quantity": 1,
+      "status": "low",
+      "lastUpdatedAt": "2024-06-15T14:55:00Z"
+    },
+    {
+      "storeId": 2,
+      "cookieId": 8,
+      "quantity": 3,
+      "status": "low",
+      "lastUpdatedAt": "2024-06-15T14:40:00Z"
+    },
+    {
+      "storeId": 2,
+      "cookieId": 9,
+      "quantity": 8,
+      "status": "available",
+      "lastUpdatedAt": "2024-06-15T15:00:00Z"
+    },
+
+    {
+      "storeId": 3,
+      "cookieId": 1,
+      "quantity": 5,
+      "status": "low",
+      "lastUpdatedAt": "2024-06-15T11:30:00Z"
+    },
+    {
+      "storeId": 3,
+      "cookieId": 2,
+      "quantity": 0,
+      "status": "sold_out",
+      "lastUpdatedAt": "2024-06-15T11:00:00Z"
+    },
+    {
+      "storeId": 3,
+      "cookieId": 3,
+      "quantity": 7,
+      "status": "available",
+      "lastUpdatedAt": "2024-06-15T11:30:00Z"
+    },
+    {
+      "storeId": 3,
+      "cookieId": 4,
+      "quantity": 12,
+      "status": "available",
+      "lastUpdatedAt": "2024-06-15T11:30:00Z"
+    },
+    {
+      "storeId": 3,
+      "cookieId": 5,
+      "quantity": 0,
+      "status": "sold_out",
+      "lastUpdatedAt": "2024-06-15T10:45:00Z"
+    },
+    {
+      "storeId": 3,
+      "cookieId": 6,
+      "quantity": 0,
+      "status": "sold_out",
+      "lastUpdatedAt": "2024-06-15T09:30:00Z"
+    },
+    {
+      "storeId": 3,
+      "cookieId": 7,
+      "quantity": 9,
+      "status": "available",
+      "lastUpdatedAt": "2024-06-15T11:30:00Z"
+    },
+    {
+      "storeId": 3,
+      "cookieId": 8,
+      "quantity": 2,
+      "status": "low",
+      "lastUpdatedAt": "2024-06-15T11:15:00Z"
+    },
+    {
+      "storeId": 3,
+      "cookieId": 9,
+      "quantity": 4,
+      "status": "low",
+      "lastUpdatedAt": "2024-06-15T11:20:00Z"
+    }
+  ]
+}
