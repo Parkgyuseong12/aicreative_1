@@ -1,0 +1,31 @@
+{
+  "name": "naver-blog-title-generator-backend",
+  "version": "1.0.0",
+  "description": "네이버 블로그 제목 생성기 백엔드",
+  "main": "dist/index.js",
+  "type": "module",
+  "scripts": {
+    "dev": "tsx watch src/index.ts",
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "crawl": "tsx src/scripts/crawl.ts"
+  },
+  "keywords": ["naver", "blog", "title", "generator", "ai"],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.32.1",
+    "express": "^4.21.2",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.7",
+    "playwright": "^1.49.1",
+    "cheerio": "^1.0.0"
+  },
+  "devDependencies": {
+    "@types/express": "^5.0.0",
+    "@types/cors": "^2.8.17",
+    "@types/node": "^22.10.5",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.2"
+  }
+}
